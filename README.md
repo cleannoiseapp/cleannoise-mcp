@@ -1,5 +1,7 @@
 # CleanNoise MCP Server
 
+[![CleanNoise MCP connector](https://glama.ai/mcp/connectors/app.cleannoise/cleannoise/badges/score.svg)](https://glama.ai/mcp/connectors/app.cleannoise/cleannoise)
+
 Remove background noise and echo from audio and video files from inside your AI agent.
 
 [CleanNoise](https://www.cleannoise.app) is an AI noise removal service. This is its remote [Model Context Protocol](https://modelcontextprotocol.io) server: an agent such as Claude Code, Cursor, Windsurf or anything built on an agent SDK can upload or import a file, clean it and download the result on its own, paid with your CleanNoise credits by the second.
@@ -8,6 +10,7 @@ Remove background noise and echo from audio and video files from inside your AI 
 - **Auth:** `Authorization: Bearer <API key>`, create a key at [cleannoise.app/account](https://www.cleannoise.app/account)
 - **Official MCP Registry:** [`app.cleannoise/cleannoise`](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.cleannoise)
 - **Full guide:** [cleannoise.app/mcp](https://www.cleannoise.app/mcp)
+- **Glama:** [glama.ai/mcp/connectors/app.cleannoise/cleannoise](https://glama.ai/mcp/connectors/app.cleannoise/cleannoise), where you can browse the tools, check the server's health and quality score, and try it in the [MCP Inspector](https://glama.ai/mcp/inspector)
 
 This repository holds setup snippets, a ready-to-paste agent prompt and examples. The server itself is hosted, so there is nothing to install or run.
 
