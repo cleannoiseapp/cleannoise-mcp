@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.cleannoise/cleannoise",
+  "title": "CleanNoise",
+  "description": "Remove background noise from audio and video files with AI. Pay per second of media.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.cleannoise.app/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.cleannoise.app/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your CleanNoise API key, created at https://www.cleannoise.app/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
